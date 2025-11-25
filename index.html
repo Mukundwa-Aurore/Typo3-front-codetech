@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBridge Projects Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text"><span class="logo-part-primary">Code</span><span class="logo-part-accent">Bridge</span></span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-left">
+            <h1 class="hero-title">Bridge Your Ideas Into <span class="digital-reality">Digital Reality</span></h1>
+            <p class="hero-subtitle">Transform complex problems into elegant software solutions. We specialize in web development, AI/ML, cloud infrastructure, and digital transformation.</p>
+            <div class="hero-buttons">
+                <a href="services.html" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Explore Services
+                </a>
+                <a href="contact.html" class="btn btn-secondary">
+                    <i class="fas fa-paper-plane"></i> Start Your Project
+                </a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-visual">
+                <div class="visual-card card-1">
+                    <i class="fas fa-code"></i>
+                    <span>Web Apps</span>
+                </div>
+                <div class="visual-card card-2">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Mobile</span>
+                </div>
+                <div class="visual-card card-3">
+                    <i class="fas fa-brain"></i>
+                    <span>AI/ML</span>
+                </div>
+                <div class="visual-card card-4">
+                    <i class="fas fa-cloud"></i>
+                    <span>Cloud</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision, Mission & Research Section -->
+    <section class="vision-section">
+        <div class="container">
+            <div class="vision-intro">
+                <h2>Vision, Mission & Beyond</h2>
+                <p>We combine engineering, research and creative thinking to turn ambitious ideas into scalable digital products.</p>
+            </div>
+            <div class="vision-grid">
+                <article class="vision-card">
+                    <h3>Our Vision</h3>
+                    <p>To be the bridge between people, businesses and technology by crafting experiences that feel intuitive, inclusive and future-ready.</p>
+                </article>
+                <article class="vision-card">
+                    <h3>Our Mission</h3>
+                    <p>Deliver reliable software that solves real problems through modern web, mobile, AI/ML and cloud solutions tailored to every client.</p>
+                </article>
+                <article class="vision-card">
+                    <h3>Research & Innovation</h3>
+                    <p>We continuously explore new tools, architectures and AI capabilities to keep your products ahead of the curve.</p>
+                </article>
+                <article class="vision-card">
+                    <h3>Community & Impact</h3>
+                    <p>We care about people first – mentoring, sharing knowledge and building solutions that create lasting positive impact.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Filter Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <p class="section-intro">Delivering excellence across industries and technologies</p>
+            
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i> All Projects
+                </button>
+                <button class="filter-btn" data-filter="web">
+                    <i class="fas fa-globe"></i> Web Apps
+                </button>
+                <button class="filter-btn" data-filter="mobile">
+                    <i class="fas fa-mobile-alt"></i> Mobile
+                </button>
+                <button class="filter-btn" data-filter="ai">
+                    <i class="fas fa-robot"></i> AI/ML
+                </button>
+                <button class="filter-btn" data-filter="cloud">
+                    <i class="fas fa-cloud"></i> Cloud
+                </button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-tag"><i class="fas fa-code"></i> Web Development</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack marketplace with real-time inventory, payment integration, and advanced analytics dashboard.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-tag"><i class="fas fa-mobile-alt"></i> Mobile App</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>Healthcare Appointment System</h3>
+                        <p>Cross-platform mobile app connecting patients with healthcare providers with real-time booking.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>API</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-tag"><i class="fas fa-brain"></i> AI/ML</span>
+                            <span class="project-year">2023</span>
+                        </div>
+                        <h3>Predictive Analytics Dashboard</h3>
+                        <p>Machine learning platform for business forecasting and data-driven decision making.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="cloud">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-tag"><i class="fas fa-cloud"></i> Cloud Infrastructure</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>Scalable Microservices Architecture</h3>
+                        <p>Cloud-native platform handling millions of requests with auto-scaling and load balancing.</p>
+                        <div class="project-tech">
+                            <span>AWS</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-tag"><i class="fas fa-graduation-cap"></i> EdTech</span>
+                            <span class="project-year">2023</span>
+                        </div>
+                        <h3>Online Learning Platform</h3>
+                        <p>Interactive e-learning system with video streaming, quizzes, and progress tracking.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Django</span>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-tag"><i class="fas fa-wallet"></i> FinTech</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3>Digital Payment Wallet</h3>
+                        <p>Secure mobile payment solution with QR codes, transaction history, and financial insights.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Blockchain</span>
+                            <span>Security</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section">
+        <div class="container">
+            <h2>Trusted Partners</h2>
+            <p class="section-intro">Working with leading institutions that drive digital transformation across Rwanda and Africa.</p>
+            <div class="partners-logos">
+                <div class="partner-logo-card">
+                    <img src="download.png" alt="RURA logo">
+                    <h4>RURA</h4>
+                    <p>Rwanda Utilities Regulatory Authority – ensuring reliable, secure and compliant digital infrastructure.</p>
+                </div>
+                <div class="partner-logo-card">
+                    <img src="irembo.png" alt="IremboGov logo">
+                    <h4>IremboGov</h4>
+                    <p>Digital government services platform providing seamless online access to public services.</p>
+                </div>
+                <div class="partner-logo-card">
+                    <img src="images.png" alt="Rwanda Development Board logo">
+                    <h4>Rwanda Development Board</h4>
+                    <p>Driving innovation, investment and private-sector led growth in Rwanda's digital economy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CodeBridge</h4>
+                    <p>Bridging ideas and technology to create digital excellence. We build tomorrow's solutions today.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#web">Web Development</a></li>
+                        <li><a href="services.html#mobile">Mobile Apps</a></li>
+                        <li><a href="services.html#cloud">Cloud & DevOps</a></li>
+                        <li><a href="services.html#ai">AI & Machine Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</li>
+                        <li><i class="fas fa-envelope"></i> hello@codebridge.com</li>
+                        <li><i class="fas fa-phone"></i> +250 788 123 456</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeBridge. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

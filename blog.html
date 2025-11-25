@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - CodeBridge</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text"><span class="logo-part-primary">Code</span><span class="logo-part-accent">Bridge</span></span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Blog Hero -->
+    <section class="page-hero blog-hero">
+        <div class="container">
+            <h1>Latest Insights</h1>
+            <p>Stay updated with our thoughts on technology trends and digital innovation</p>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post">
+        <div class="container">
+            <article class="featured-article">
+                <div class="featured-content">
+                    <div class="post-meta">
+                        <span class="post-category"><i class="fas fa-tag"></i> Featured</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> November 15, 2024</span>
+                    </div>
+                    <h2>The Future of Web Development in 2025</h2>
+                    <p>Exploring emerging technologies, frameworks, and best practices that are revolutionizing how we build modern web applications and experiences. From AI-powered development tools to serverless architectures, discover what's shaping the future.</p>
+                    <div class="post-stats">
+                        <span><i class="fas fa-clock"></i> 8 min read</span>
+                        <span><i class="fas fa-user"></i> Sarah Johnson</span>
+                    </div>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-book-open"></i> Read Article</a>
+                </div>
+                <div class="featured-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid-layout">
+                <article class="blog-item large">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span class="blog-tag"><i class="fas fa-robot"></i> AI/ML</span>
+                    </div>
+                    <div class="blog-text">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 10, 2024</span>
+                            <span><i class="fas fa-clock"></i> 6 min</span>
+                        </div>
+                        <h3>Integrating AI into Business Operations</h3>
+                        <p>How artificial intelligence is transforming business processes, automating workflows, and creating unprecedented opportunities for innovation across industries.</p>
+                        <a href="#" class="read-link"><i class="fas fa-arrow-right"></i> Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-item">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <span class="blog-tag"><i class="fas fa-palette"></i> Design</span>
+                    </div>
+                    <div class="blog-text">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 5, 2024</span>
+                        </div>
+                        <h3>Mobile-First Design Principles</h3>
+                        <p>Best practices for designing beautiful, responsive interfaces that deliver exceptional user experiences.</p>
+                        <a href="#" class="read-link"><i class="fas fa-arrow-right"></i> Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-item">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <span class="blog-tag"><i class="fas fa-server"></i> Cloud</span>
+                    </div>
+                    <div class="blog-text">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Oct 28, 2024</span>
+                        </div>
+                        <h3>Cloud Architecture for Scale</h3>
+                        <p>Understanding microservices, containers, and modern deployment strategies for building cloud-native apps.</p>
+                        <a href="#" class="read-link"><i class="fas fa-arrow-right"></i> Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-item">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span class="blog-tag"><i class="fas fa-lock"></i> Security</span>
+                    </div>
+                    <div class="blog-text">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Oct 20, 2024</span>
+                        </div>
+                        <h3>Web Security Best Practices</h3>
+                        <p>Essential security measures every web application needs to protect user data and prevent attacks.</p>
+                        <a href="#" class="read-link"><i class="fas fa-arrow-right"></i> Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-item">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <span class="blog-tag"><i class="fas fa-code"></i> Development</span>
+                    </div>
+                    <div class="blog-text">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Oct 15, 2024</span>
+                        </div>
+                        <h3>Optimizing Web Performance</h3>
+                        <p>Techniques to make your web applications faster, more efficient, and provide better user experiences.</p>
+                        <a href="#" class="read-link"><i class="fas fa-arrow-right"></i> Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CodeBridge</h4>
+                    <p>Bridging ideas and technology to create digital excellence. We build tomorrow's solutions today.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Projects</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#web">Web Development</a></li>
+                        <li><a href="services.html#mobile">Mobile Apps</a></li>
+                        <li><a href="services.html#cloud">Cloud & DevOps</a></li>
+                        <li><a href="services.html#ai">AI & Machine Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</li>
+                        <li><i class="fas fa-envelope"></i> hello@codebridge.com</li>
+                        <li><i class="fas fa-phone"></i> +250 788 123 456</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CodeBridge. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
